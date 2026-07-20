@@ -1,41 +1,49 @@
-body{
-   display: flex;
-   margin: 0;
-   min-height: 100vh;
-   justify-content: center;
-   align-items: center;
+body {
+    display: flex;
+    margin: 0;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
 }
-.header{
-     font-size: 50px;
-     text-align: center;
-     margin: 3px;
-     color: red;
+
+.header {
+    font-size: 50px;
+    text-align: center;
+    margin: 3px;
+    color: red;
 }
-.output{
+
+.output {
     font-size: 50px;
     text-align: center;
 }
-.reset{
+
+.reset {
     padding: 10px;
-    margin:5px;
+    margin: 5px;
     font-size: larger;
 }
-.inc{
-    padding:10px;
-    margin:5px;
+
+.inc {
+    padding: 10px;
+    margin: 5px;
     font-size: larger;
 }
-.dec{
-    padding:10px;
-    margin:5px;
+
+.dec {
+    padding: 10px;
+    margin: 5px;
     font-size: larger;
 }
-.inc:hover{
-   background-color: antiquewhite;
-}
-.dec:hover{
+
+.inc:hover {
     background-color: antiquewhite;
 }
-.reset:hover{
+
+.dec:hover {
+    background-color: antiquewhite;
+}
+
+.reset:hover {
     background-color: antiquewhite;
 }
